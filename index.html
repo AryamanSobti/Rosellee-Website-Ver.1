@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Rosellee | Handmade flower bouquets and gifts, New Delhi</title>
+<meta name="description" content="Handmade pipe-cleaner bouquets, aasans, mini flower pots and gifts from The Rosellee, New Delhi. Shipping across India. Customisation available.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to the shop</a>
+
+<!-- 1. STICKY NAVIGATION -->
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top">The Rosellee</a>
+  <nav class="links" aria-label="Main">
+    <a href="#shop">Shop</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="theme-btn" id="theme" type="button" aria-label="Switch to night mode">&#9790;</button>
+  <button class="cart-btn" id="open-cart" type="button" aria-label="Open cart">Cart (<span id="count">0</span>)</button>
+</div></header>
+
+<main id="top">
+
+<!-- 2. HERO -->
+<section class="hero wrap">
+  <div>
+    <p class="eyebrow">Handmade in New Delhi</p>
+    <h1><span class="line"><span>Signs of love,</span></span><span class="line"><span>made beautiful.</span></span></h1>
+    <p class="fade">Bouquets, aasans and little gifts shaped by hand from soft pipe cleaners and pearls. Flowers that last, made just for you.</p>
+    <a class="btn fade" href="#shop">Shop now</a>
+  </div>
+  <!-- Hero photo: swap assets/sunflower-bouquet.jpg for any product photo -->
+  <figure><img src="assets/sunflower-bouquet.jpg" alt="Handmade sunflower and daisy bouquet in pink and gold wrapping"></figure>
+</section>
+
+<!-- 3. SHOP GRID (each card is plain HTML: edit name, data-price, data-desc and the image path) -->
+<section id="shop"><div class="wrap">
+  <div class="head"><div><p class="eyebrow">The collection</p><h2>Shop</h2></div><p class="eyebrow">Shipping across India &middot; Customisation available</p></div>
+  <div class="filters" role="group" aria-label="Filter products">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="bouquets" aria-pressed="false">Bouquets</button>
+    <button type="button" data-f="hampers" aria-pressed="false">Gift hampers</button>
+    <button type="button" data-f="pots" aria-pressed="false">Mini pots</button>
+    <button type="button" data-f="decor" aria-pressed="false">Decor &amp; aasan</button>
+    <button type="button" data-f="accessories" aria-pressed="false">Bags &amp; keychains</button>
+  </div>
+  <div class="grid" id="grid">
+    <article class="card" data-id="sunflower-bag" data-cat="accessories" data-price="499" data-desc="A handmade pipe-cleaner sunflower bag with a pearl-bead handle. Light, cheerful and made to order.">
+      <div class="media"><img src="assets/sunflower-bag.jpg" alt="Sunflower Pearl Bag, handmade by The Rosellee" loading="lazy"><span class="badge">New</span><button class="quick" type="button" aria-label="Quick view: Sunflower Pearl Bag">Quick view</button></div>
+      <div class="info"><h3>Sunflower Pearl Bag</h3><span class="price">&#8377;499</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="lotus-aasan" data-cat="decor" data-price="499" data-desc="A pink lotus seat with pearl accents and green leaves, made for your Laddu Gopal idol.">
+      <div class="media"><img src="assets/lotus-aasan.jpg" alt="Lotus Aasan for Laddu Gopal, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Lotus Aasan for Laddu Gopal">Quick view</button></div>
+      <div class="info"><h3>Lotus Aasan for Laddu Gopal</h3><span class="price">&#8377;499</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="xmas-tree" data-cat="decor" data-price="199" data-desc="A tabletop tree with pom-pom baubles, candy canes, tiny Santa hats and a star on a wooden base.">
+      <div class="media"><img src="assets/xmas-tree.jpg" alt="Pipe Cleaner Christmas Tree, handmade by The Rosellee" loading="lazy"><span class="badge">New</span><button class="quick" type="button" aria-label="Quick view: Pipe Cleaner Christmas Tree">Quick view</button></div>
+      <div class="info"><h3>Pipe Cleaner Christmas Tree</h3><span class="price">&#8377;199</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="pink-lily-bouquet" data-cat="bouquets" data-price="399" data-desc="Pink lilies, tulips and little white daisies in blush wrapping with gold edges. Flowers that never wilt.">
+      <div class="media"><img src="assets/pink-lily-bouquet.jpg" alt="Pink Lily and Tulip Bouquet, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Pink Lily and Tulip Bouquet">Quick view</button></div>
+      <div class="info"><h3>Pink Lily and Tulip Bouquet</h3><span class="price">&#8377;399</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="pen-stand" data-cat="decor" data-price="249" data-desc="A pink lotus holder for pens or makeup brushes, with leaves, tiny flowers and a curling vine.">
+      <div class="media"><img src="assets/pen-stand.jpg" alt="Lotus Pen Stand, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Lotus Pen Stand">Quick view</button></div>
+      <div class="info"><h3>Lotus Pen Stand</h3><span class="price">&#8377;249</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="sunflower-bouquet" data-cat="bouquets" data-price="399" data-desc="Sunflowers and daisies wrapped in pink and gold with a white ribbon. A bright gift for any occasion.">
+      <div class="media"><img src="assets/sunflower-bouquet.jpg" alt="Sunflower Gift Bouquet, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Sunflower Gift Bouquet">Quick view</button></div>
+      <div class="info"><h3>Sunflower Gift Bouquet</h3><span class="price">&#8377;399</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="janmashtami-aasan" data-cat="decor" data-price="499" data-desc="An orange and green flower aasan with a woven centre and pearl details, made for Janmashtami celebrations.">
+      <div class="media"><img src="assets/janmashtami-aasan.jpg" alt="Janmashtami Special Aasan, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Janmashtami Special Aasan">Quick view</button></div>
+      <div class="info"><h3>Janmashtami Special Aasan</h3><span class="price">&#8377;499</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="lavender-pot" data-cat="pots" data-price="199" data-desc="A tiny pot of lavender-purple flowers with pearl centres. Sweet for desks and shelves.">
+      <div class="media"><img src="assets/lavender-pot.jpg" alt="Lavender Flower Pot, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Lavender Flower Pot">Quick view</button></div>
+      <div class="info"><h3>Lavender Flower Pot</h3><span class="price">&#8377;199</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="lily-pot" data-cat="pots" data-price="199" data-desc="Bright lilies with pearl centres in a ribbed white pot.">
+      <div class="media"><img src="assets/lily-pot.jpg" alt="Lily Flower Pot, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Lily Flower Pot">Quick view</button></div>
+      <div class="info"><h3>Lily Flower Pot</h3><span class="price">&#8377;199</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="kamal-aasan" data-cat="decor" data-price="499" data-desc="A large lotus seat in magenta and pink petals around a sunshine-yellow centre, finished with pearls.">
+      <div class="media"><img src="assets/kamal-aasan.jpg" alt="Kamal Aasan for Laddu Gopal, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Kamal Aasan for Laddu Gopal">Quick view</button></div>
+      <div class="info"><h3>Kamal Aasan for Laddu Gopal</h3><span class="price">&#8377;499</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="mini-bouquet-keychain" data-cat="accessories" data-price="99" data-desc="A tiny bouquet of a sunflower, tulip and daisies tied with a green bow, ready to clip on a bag or keys.">
+      <div class="media"><img src="assets/mini-bouquet-keychain.jpg" alt="Miniature Flower Bouquet Keychain, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Miniature Flower Bouquet Keychain">Quick view</button></div>
+      <div class="info"><h3>Miniature Flower Bouquet Keychain</h3><span class="price">&#8377;99</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="gift-bouquet" data-cat="hampers" data-price="499" data-desc="A gift bouquet of accessories and self-care treats wrapped in pink and gold. Contents can be customised.">
+      <div class="media"><img src="assets/gift-bouquet.jpg" alt="Self-care Gift Bouquet, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Self-care Gift Bouquet">Quick view</button></div>
+      <div class="info"><h3>Self-care Gift Bouquet</h3><span class="price">&#8377;499</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="daisy-pot" data-cat="pots" data-price="199" data-desc="A pink daisy with a pearl centre in a little white pot.">
+      <div class="media"><img src="assets/daisy-pot.jpg" alt="Pink Daisy Flower Pot, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Pink Daisy Flower Pot">Quick view</button></div>
+      <div class="info"><h3>Pink Daisy Flower Pot</h3><span class="price">&#8377;199</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="hero-plush" data-cat="accessories" data-price="149" data-desc="A tiny handmade plush superhero in red and blue pipe cleaners. A fun gift for kids and collectors.">
+      <div class="media"><img src="assets/hero-plush.jpg" alt="Little Hero Plush, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Little Hero Plush">Quick view</button></div>
+      <div class="info"><h3>Little Hero Plush</h3><span class="price">&#8377;149</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="sunflower-combo" data-cat="hampers" data-price="499" data-desc="A sunflower gift set with a handwritten note card. Tell us which pieces you would like in your set.">
+      <div class="media"><img src="assets/sunflower-combo.jpg" alt="Sunflower Gift Combo, handmade by The Rosellee" loading="lazy"><span class="badge">New</span><button class="quick" type="button" aria-label="Quick view: Sunflower Gift Combo">Quick view</button></div>
+      <div class="info"><h3>Sunflower Gift Combo</h3><span class="price">&#8377;499</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="sunflower-pot" data-cat="pots" data-price="299" data-desc="A sunny sunflower in a brown pot with a yellow heart.">
+      <div class="media"><img src="assets/sunflower-pot.jpg" alt="Sunflower Flower Pot, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Sunflower Flower Pot">Quick view</button></div>
+      <div class="info"><h3>Sunflower Flower Pot</h3><span class="price">&#8377;299</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="tiny-bloom" data-cat="accessories" data-price="199" data-desc="A soft white and green flower keychain with a pearl centre.">
+      <div class="media"><img src="assets/tiny-bloom.jpg" alt="Tiny Bloom Keychain, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Tiny Bloom Keychain">Quick view</button></div>
+      <div class="info"><h3>Tiny Bloom Keychain</h3><span class="price">&#8377;199</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="blue-marigold-pot" data-cat="pots" data-price="199" data-desc="Blue flowers with a pearl centre in a white pot with a blue heart.">
+      <div class="media"><img src="assets/blue-marigold-pot.jpg" alt="Blue Marigold Flower Pot, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Blue Marigold Flower Pot">Quick view</button></div>
+      <div class="info"><h3>Blue Marigold Flower Pot</h3><span class="price">&#8377;199</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="photo-bouquet" data-cat="bouquets" data-price="399" data-desc="Pink lilies with your favourite photos tucked in. Send us your pictures and colours and we make it yours.">
+      <div class="media"><img src="assets/photo-bouquet.jpg" alt="Custom Lily Photo Bouquet, handmade by The Rosellee" loading="lazy"><span class="badge">New</span><button class="quick" type="button" aria-label="Quick view: Custom Lily Photo Bouquet">Quick view</button></div>
+      <div class="info"><h3>Custom Lily Photo Bouquet</h3><span class="price">&#8377;399</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+    <article class="card" data-id="multicolor-aasan" data-cat="decor" data-price="399" data-desc="A bold aasan with magenta petals, a yellow centre and green leaves, made for Laddu Gopal.">
+      <div class="media"><img src="assets/multicolor-aasan.jpg" alt="Multicolour Flower Aasan, handmade by The Rosellee" loading="lazy"><button class="quick" type="button" aria-label="Quick view: Multicolour Flower Aasan">Quick view</button></div>
+      <div class="info"><h3>Multicolour Flower Aasan</h3><span class="price">&#8377;399</span></div>
+      <button class="btn add" type="button">Add to cart</button>
+    </article>
+  </div>
+</div></section>
+
+<!-- 4. QUICK-VIEW POP-UP -->
+<dialog id="qv" aria-labelledby="qv-name">
+  <form method="dialog"><button class="close" aria-label="Close quick view">&times;</button></form>
+  <div class="qv">
+    <img id="qv-img" alt="">
+    <div class="body">
+      <h3 id="qv-name"></h3><span class="price" id="qv-price"></span><p id="qv-desc"></p>
+      <label>Variant<select id="qv-var"><option>As shown</option><option>Custom colours</option></select></label>
+      <label>Quantity<input id="qv-qty" type="number" min="1" max="10" value="1"></label>
+      <p><small>Want different colours or a name added? Choose Custom colours and we will confirm the details with you.</small></p>
+      <button class="btn" id="qv-add" type="button">Add to cart</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- 5. CART DRAWER -->
+<aside class="drawer" id="drawer" aria-label="Shopping cart">
+  <div class="dh"><h2>Your cart</h2><button id="close-cart" type="button" aria-label="Close cart">&times;</button></div>
+  <ul id="items"></ul>
+  <div class="df">
+    <p class="tot"><span>Total</span><span class="price" id="total">&#8377;0</span></p>
+    <a class="btn" id="checkout" href="#" target="_blank" rel="noopener">Checkout on WhatsApp</a>
+    <small>There is no online payment on this site. We confirm the final total, delivery and payment with you on WhatsApp.
+      <br><div class="DMINFO">DM your order at +91 8287986062</div> 
+    </small>
+  </div>
+</aside>
+<div class="veil" id="veil"></div>
+
+<!-- 6. ABOUT -->
+<section id="about"><div class="wrap about">
+  <img src="assets/sunflower-combo.jpg" alt="A sunflower gift set with a handwritten note on a wooden tray" loading="lazy">
+  <div>
+    <p class="eyebrow">Our story</p><h2>A bouquet that stays.</h2>
+    <p style="margin-block:1.5rem">The Rosellee began in New Delhi in 2025 with a simple idea: flowers should not have to wilt. Every piece is shaped by hand from pipe cleaners and finished with pearls and ribbon, so a sign of love can sit on your shelf for years.</p>
+    <p>Most pieces can be customised. Tell us your colours, names or photos and we will make it yours.</p>
+    <div class="values">
+      <div><h3>Handmade</h3><p>Every petal is shaped by hand.</p></div>
+      <div><h3>Personal</h3><p>Your colours, your names, your photos.</p></div>
+      <div><h3>Lasting</h3><p>Flowers that never wilt.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 7. REVIEWS -->
+<section id="reviews"><div class="wrap">
+  <p class="eyebrow">Kind words</p><h2>Reviews</h2>
+  <div class="quotes">
+    <blockquote>"Such a beautiful surprise, Every detail was perfect and the bouquet was full of love The quality and presentation are top notch Highly recommend it for gifting Thank you for making this bouquet so special and memorable Will definitely shop again soon"<cite>Customer, Delhi</cite></blockquote>
+    <blockquote>"Loved this chocolate bouquet and photo collage super creative, and way more useful. Best part is the hotwheels. The quality of picture was too good and the looks were asthetic. Its a perfect gift to gift someone."<cite>Customer, Delhi</cite></blockquote>
+    <blockquote>"Had a wonderful experience! got the flowers delivered within 24 hours and exactly as i had pictured in mind. everything from the initial conversation to receiving the order was seamless. i'm very happy with the quality and service highly recommended!!"<cite>Customer, Delhi</cite></blockquote>
+  </div>
+  <p style="margin-top:2rem"><a class="btn" href="https://www.instagram.com/therosellee/" target="_blank" rel="noopener">More reviews on Instagram</a></p>
+</div></section>
+
+<!-- 8. FAQ -->
+<section id="faq"><div class="wrap">
+  <p class="eyebrow">Good to know</p><h2>Questions</h2>
+  <div class="faq">
+    <details><summary>Shipping</summary><p>We ship across India. Every piece is made by hand, so please allow a few days for making plus delivery time. We confirm the date when you order.</p></details>
+    <details><summary>Returns</summary><p>Each piece is made for you, so custom orders cannot be returned. If your order arrives damaged, send us a photo on WhatsApp or Instagram and we will make it right.</p></details>
+    <details><summary>Payment</summary><p>Add your pieces to the cart and send the order on WhatsApp. We confirm the total and share payment details with you there.</p></details>
+    <details><summary>Care</summary><p>Keep your piece dry and away from direct sun, water and open flames. Dust it gently with a soft brush.</p></details>
+  </div>
+</div></section>
+
+</main>
+
+<!-- 9. FOOTER AND CONTACT -->
+<footer class="site-footer" id="contact"><div class="wrap">
+  <p class="eyebrow">Say hello</p>
+  <a class="mail" id="mail" href="https://www.instagram.com/therosellee/" target="_blank" rel="noopener">@therosellee</a>
+  <div class="row">
+    <span>&copy; 2026 The Rosellee &middot; New Delhi, India</span>
+    <nav aria-label="Footer">
+      <a href="https://www.instagram.com/therosellee/" target="_blank" rel="noopener">Instagram</a>
+      <a id="wa" href="#" target="_blank" rel="noopener" hidden>WhatsApp</a>
+      <a href="#faq">Shipping &amp; returns</a>
+    </nav>
+  </div>
+</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
